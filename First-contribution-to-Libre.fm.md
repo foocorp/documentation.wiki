@@ -12,6 +12,7 @@ Contributions in the following areas are very welcome right now (early October 2
 * [Reporting bugs with the current 2024 layout](https://github.com/foocorp/hacienda/issues/new)
 * [Design ideas for the future](https://github.com/foocorp/hacienda/issues?q=is%3Aissue+is%3Aopen+label%3Adesign)
 * [Getting the blog moved to a static site](https://github.com/foocorp/hacienda/issues/45)
+* Advocacy work: tell people you're using Libre.fm, [add links to your personal website and Fediverse profile](https://github.com/foocorp/hacienda/issues/39)
 
 Right now we're not looking for much in the way of code contributions but we'll be soon looking for PHP and Rails developers.
 
